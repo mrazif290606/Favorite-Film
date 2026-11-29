@@ -1,0 +1,5 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{background:#090909;color:#F5F5F5}
+.fade{animation:f .8s ease both}@keyframes f{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.inp{width:100%;background:#141414;border:1px solid #2a2a2a;padding:.6rem .75rem;font-size:.875rem;outline:none}.inp:focus{border-color:#C6A76A}
+.btn{border:1px solid #C6A76A;color:#C6A76A;padding:.6rem 1.4rem;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;transition:.3s;display:inline-block}.btn:hover{background:#C6A76A;color:#090909}
