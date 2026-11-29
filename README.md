@@ -14,3 +14,5 @@ Jalankan `update-v3.sql` di Supabase SQL Editor. Nama, bio, dan foto profil diub
 
 ## Urutan file SQL untuk instalasi baru
 `schema.sql` → `update.sql` → `update-v3.sql`
+
+ 
